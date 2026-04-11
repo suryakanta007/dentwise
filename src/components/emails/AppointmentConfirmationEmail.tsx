@@ -10,6 +10,7 @@ import {
   Section,
   Text,
 } from "@react-email/components";
+import { getBaseUrl } from "@/lib/url";
 
 interface AppointmentConfirmationEmailProps {
   doctorName: string;
@@ -82,7 +83,7 @@ function AppointmentConfirmationEmail({
           </Text>
 
           <Section style={buttonContainer}>
-            <Link style={button} href={process.env.NEXT_PUBLIC_APP_URL + "/appointments"}>
+            <Link style={button} href={getBaseUrl() + "/appointments"}>
               View My Appointments
             </Link>
           </Section>
